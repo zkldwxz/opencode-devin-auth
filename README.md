@@ -1,7 +1,7 @@
 # @magpie-community/opencode-devin-auth
 
 > Standalone copy of [magpie-community/plugins `packages/devin`](https://github.com/magpie-community/plugins/tree/main/packages/devin)
-> with one fix ahead of upstream: tool parameter descriptions move out of the schema, so
+> with one fix ahead of upstream ([plugins#1674](https://github.com/magpie-community/plugins/pull/1674)): tool parameter descriptions move out of the schema, so
 > Devin stops refusing Cursor's tools with "MCP configuration issue". Install it in magpie
 > with `magpie plugin add github:zkldwxz/opencode-devin-auth`; go back to the community
 > package once upstream ships the fix.
